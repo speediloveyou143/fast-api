@@ -1,0 +1,25 @@
+# Routes
+- post-->/employee
+  - name
+  - email
+  - mobile_number
+  - address
+    - country
+    - state
+    - village
+    - pincode
+    - family_details
+      - father
+      - mother
+      - siblings
+  - skills
+    - python
+    - AI-ML
+    - devOps
+    - AWS
+  - salary_details
+    - salary
+    - increment
+    - bonus
+  - marriage
+    - True/False
